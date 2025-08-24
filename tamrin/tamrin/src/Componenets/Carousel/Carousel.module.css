@@ -1,0 +1,198 @@
+/* Google Font (Poppins) */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap");
+
+/* Remove background + shadow */
+.carousel__wrapper {
+  width: 100%;
+  margin: auto;
+  border-radius: 0;
+  overflow: hidden;
+  background: transparent;
+  box-shadow: none;
+  font-family: "Poppins", sans-serif;
+}
+
+.img__container {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 500px;
+  overflow: hidden;
+}
+
+/* IMAGE ANIMATION */
+.img__rapper {
+  /* left: 100%; */
+  /* right: -100%; */
+  width: 400px !important;
+  margin-left: 50rem;
+  border-radius: 12px;
+  object-fit: contain;
+  animation: zoomIn 2s ease forwards;
+}
+
+
+
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* TEXT OVERLAY */
+.hero__overlay {
+  position: absolute;
+  left: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: left;
+  max-width: 500px;
+}
+
+.hero__title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: #3a3a3a;
+  opacity: 0;
+  animation: slideInLeft 1.2s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.hero__subtitle {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #474747;
+  opacity: 0;
+  animation: slideInRight 1.2s ease forwards;
+  animation-delay: 0.8s;
+}
+
+.hero_span {
+  font-weight: 800;
+}
+.hero__span {
+  color: var(--primary-shade);
+  font-weight: 800;
+}
+
+/* ANIMATIONS */
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-80px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(80px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* ------------------- RESPONSIVENESS ------------------- */
+
+/* Laptop */
+@media (max-width: 1366px) {
+  .img__rapper {
+    width: 500px !important;
+    margin-left: 55%;
+  }
+  .hero__overlay {
+    left: 15%;
+  }
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  .hero__subtitle {
+    font-size: 2rem;
+  }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .img__rapper {
+    width: 280px !important;
+    margin-left: 50%;
+
+  }
+  .hero__overlay {
+    left: 10%;
+    max-width: 80%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .img__rapper {
+    width: 340px !important;
+    margin-left: 1rem;
+  }
+  .hero__overlay {
+    left: 75%;
+    top: 55%;
+    transform: translate(-50%, -50%);
+    text-align:center;
+    max-width: 100%;
+  }
+  .hero__title {
+    font-size: 1.6rem;
+  }
+  .hero__subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* Small Phone */
+@media (max-width: 480px) {
+  .img__rapper {
+    margin-top: 3.5rem;
+    width: 300px !important;
+    margin-left: 28%;
+    transform: translate(-50%, -50%);
+  }
+  .hero__overlay {
+    top: 35%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    max-width: 85%;
+  }
+  .hero__title {
+    /* potition: absolute; */
+    /* margin-top: 50%; */
+    
+    font-size: 1.4rem;
+  }
+  .hero__span {
+    font-size: 1rem;
+    display: block
+    /* margin-left: -1%; */
+  }
+  /* .hero_span{
+    font-weight: 800;
+  }
+   */
+  .hero__subtitle {
+    font-size: 0.9rem;
+    ;
+    /* margin-left: -1%; */
+  }
+}

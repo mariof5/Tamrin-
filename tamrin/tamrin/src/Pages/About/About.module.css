@@ -1,0 +1,460 @@
+/* About.module.css */
+.aboutContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Particle background */
+.particlesContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  background: linear-gradient(135deg, #2893eb, #6c4ef5);
+  border-radius: 50%;
+  opacity: 0.3;
+}
+
+/* Background shape */
+.backgroundShape {
+  position: absolute;
+  top: -500px;
+  right: -300px;
+  width: 800px;
+  height: 800px;
+  background: linear-gradient(135deg, rgba(40, 147, 235, 0.1) 0%, rgba(106, 76, 245, 0.1) 100%);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2893eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.highlight {
+  color: #2893eb;
+}
+
+.titleUnderline {
+  height: 4px;
+  background: linear-gradient(to right, #2893eb, #6c4ef5);
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Intro section */
+.introSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 100px;
+  flex-wrap: wrap;
+}
+
+.introContent {
+  flex: 1;
+  min-width: 300px;
+}
+
+.introContent h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+.introContent p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.introVisual {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+}
+
+.imageContainer {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.mainImage {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 2;
+}
+
+.imageBorder {
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  right: -15px;
+  bottom: -15px;
+  border: 3px solid #2893eb;
+  border-radius: 30px;
+  opacity: 0;
+  z-index: 1;
+}
+
+.floatingElement1, .floatingElement2, .floatingElement3 {
+  position: absolute;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+.floatingElement1 {
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(135deg, #2893eb, #6c4ef5);
+  top: -20px;
+  right: -20px;
+  box-shadow: 0 5px 15px rgba(40, 147, 235, 0.4);
+}
+
+.floatingElement2 {
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, #6c4ef5, #2893eb);
+  bottom: -15px;
+  left: -15px;
+  box-shadow: 0 5px 15px rgba(106, 76, 245, 0.4);
+}
+
+.floatingElement3 {
+  width: 15px;
+  height: 15px;
+  background: linear-gradient(135deg, #2893eb, #1a1a1a);
+  top: 50%;
+  right: -30px;
+}
+
+/* Stats */
+.statsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.statItem {
+  text-align: center;
+  flex: 1;
+  min-width: 120px;
+}
+
+.statItem h3 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2893eb;
+  margin-bottom: 5px;
+}
+
+.statItem p {
+  font-size: 0.9rem;
+  color: #777;
+  font-weight: 500;
+}
+
+/* Mission section - Updated style */
+.missionSection {
+  background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+  padding: 100px 40px;
+  border-radius: 30px;
+  margin-bottom: 100px;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+.missionContent {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.missionContent h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.missionContent p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.missionHighlight {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 5px;
+  background: linear-gradient(to right, #4fc3f7, #29b6f6);
+  border-radius: 5px;
+}
+
+.missionSection::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') center/cover;
+  opacity: 0.1;
+  z-index: 1;
+}
+
+/* Values section */
+.valuesSection {
+  margin-bottom: 100px;
+  text-align: center;
+}
+
+.valuesSection h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.valuesSection > p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.valueCard {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.valueCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(to right, #2893eb, #6c4ef5);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.valueCard:hover::before {
+  transform: scaleX(1);
+}
+
+.valueIcon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.valueCard h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.valueCard p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Services section - New style */
+.servicesSection {
+  margin-bottom: 100px;
+  text-align: center;
+}
+
+.servicesSection h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.servicesSection > p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.serviceCard {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.serviceCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(to right, #ff6b6b, #ff9e7d);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.serviceCard:hover::before {
+  transform: scaleX(1);
+}
+
+.serviceIcon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.serviceCard h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.serviceCard p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* CTA section */
+.ctaSection {
+  background: linear-gradient(135deg, #2893eb 0%, #6c4ef5 100%);
+  padding: 80px 40px;
+  border-radius: 30px;
+  text-align: center;
+  color: white;
+}
+
+.ctaSection h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.ctaSection p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.9;
+}
+
+.ctaSection button {
+  background: white;
+  color: #2893eb;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+/* first commit */
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .aboutContainer {
+    padding: 60px 15px;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+  }
+  
+  .introSection {
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .statsContainer {
+    gap: 20px;
+  }
+  
+  .statItem {
+    min-width: calc(50% - 20px);
+  }
+  
+  .missionSection, .ctaSection {
+    padding: 60px 20px;
+  }
+  
+  .valuesGrid, .servicesGrid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 2rem;
+  }
+  
+  .statItem {
+    min-width: 100%;
+  }
+  
+  .valuesGrid, .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+}
